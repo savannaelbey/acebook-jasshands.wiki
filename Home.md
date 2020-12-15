@@ -6,3 +6,5 @@ Annabel began the process of deploying the app to Heroku as it was suggested tha
 We aren't 100% sure if the table functionality will now be available to all online but this will reveal itself once we start building the app.
 Savanna also hooked her Github up to Travis so we can start running tests.  Again we will discover if this works once we have started pushing code.
 Created User Stories based on current tasks on Trello board
+
+15/12/20 - 
