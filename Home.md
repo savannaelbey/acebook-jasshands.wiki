@@ -8,4 +8,4 @@ Savanna also hooked her Github up to Travis so we can start running tests. Again
 We created a list of user stories based on current tasks on the Trello board.
 
 15/12/20 - 
-As we're all totally new to Rails, we decided to spend the morning learning how it works and getting familiar with the skeleton of a rails project.
+As we're all totally new to Rails, we decided to spend the morning learning how it works and getting familiar with the skeleton/structure of a rails project.
