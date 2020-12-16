@@ -9,3 +9,6 @@ We created a list of user stories based on current tasks on the Trello board.
 
 15/12/20 - 
 As we're all totally new to Rails, we decided to spend the day learning how it works and getting familiar with the skeleton/structure of a rails project. We used a mix of the official Rails documentation and some YouTube tutorials. In our afternoon retro we decided to spend Thursday diagramming: class relationships, an entity relationship diagram and the different user journeys.
+
+16/12/20 -
+We spent the morning creating a flow chart documenting the user journey (using Lucidchart) and a mockup of the different web pages (using Balsamiq). This helped us to think about the user experience in detail and we spent some time as a group discussing how we want our website to function.
