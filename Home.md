@@ -8,4 +8,4 @@ Savanna also hooked her Github up to Travis so we can start running tests. Again
 We created a list of user stories based on current tasks on the Trello board.
 
 15/12/20 - 
-As we're all totally new to Rails, we decided to spend the morning learning how it works and getting familiar with the skeleton/structure of a rails project.
+As we're all totally new to Rails, we decided to spend the day learning how it works and getting familiar with the skeleton/structure of a rails project. We used a mix of the official Rails documentation and some YouTube tutorials. In our afternoon retro we decided to spend Thursday diagramming: class relationships, an entity relationship diagram and the different user journeys.
