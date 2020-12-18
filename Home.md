@@ -12,3 +12,9 @@ As we're all totally new to Rails, we decided to spend the day learning how it w
 
 16/12/20 -
 We spent the morning creating a flow chart documenting the user journey (using Lucidchart) and a mockup of the different web pages (using Balsamiq). This helped us to think about the user experience in detail and we spent some time as a group discussing how we want our website to function. In the afternoon we split into pairs to create the ERD, class diagram and sequence diagram. Creating the ERD went smoothly, however we ran into difficulties creating the class and sequence diagrams due to holes in our Rails knowledge. We decided to put these diagrams aside for now and focus on learning Rails tomorrow morning. We agreed to return to the sequence diagram once we have a better grounding in Rails.
+
+17/12/20 -
+We had a busy morning, leaving little time for project work. Annabel and Savanna had process reviews. We also met with our coach, Josue, to talk through our first two-day sprint. He encouraged us to move from diagramming to coding. We split into pairs in the afternoon. Annabel and Savanna tried to fix Travis so that github would register whether or not tests were passing – to no avail. Meanwhile, Josh and Samantha implemented the first user stories: sign up and sign in.
+
+18/12/20 -
+We lost Savanna to illness today. Josh and Annabel had some fun with merging branches to work on adding features for users. They figured out how to add an email column to their user table and add this to the sign up form. Samantha did some solo research into making posts belong to the users that post them. The afternoon was spent watching demos by the Blue September cohort, followed by our own cohort's retro. WE ARE READY FOR THE CHRISTMAS BREAK.
